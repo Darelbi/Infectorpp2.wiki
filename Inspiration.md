@@ -20,9 +20,3 @@ I took some time (well almost 2 years) to meditate about Dependency Injection in
 Note that in no way I pretend to make the silver bullet. I created a simple framework that is easy to modify (note that it is deliberately not "extensible", you have to modify source code) and allow to do great things with minimum effort (great things != all things).
 
 Less code is generally better, when you focus on few key features you have the chance to create a more effective application (if you are searching for a DI framework you are already searching for better and more maintainable code) with better API.
-
--------
-
-In the meanwhile 2 frameworks made their way mimicking most features from [Ninject](http://www.ninject.org/). While I appreciate the effort (I can't understand what their code do) to provide something equivalent to managed languages, I think those 2 frameworks missed the chance to create something more "c++ shaped". I tried to use them in my projects for a while, but suddendly I found myself spending more time debuggin the Dependency Injection part more often than code of my applications. This revived in me the interest in continuing developing my own solution that's why I started Infectorpp2.
-
-
