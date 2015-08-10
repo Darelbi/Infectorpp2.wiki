@@ -23,6 +23,6 @@ Less code is generally better, when you focus on few key features you have the c
 
 -------
 
-In the meanwhile 2 frameworks made their way mimicking most features from [Ninject](http://www.ninject.org/). While I appreciate the effort (I can't understand what their code do, and I like to think to be a "C++ expert") to provide something equivalent to managed languages, I think those 2 frameworks missed the chance to create something more "c++ shaped". I tried to use them in my projects for a while, but suddendly I found myself spending more time debuggin the Dependency Injection part more often than code of my applications. This revived in me the interested in continuing my own solution that's why I started Infectorpp2.
+In the meanwhile 2 frameworks made their way mimicking most features from [Ninject](http://www.ninject.org/). While I appreciate the effort (I can't understand what their code do) to provide something equivalent to managed languages, I think those 2 frameworks missed the chance to create something more "c++ shaped". I tried to use them in my projects for a while, but suddendly I found myself spending more time debuggin the Dependency Injection part more often than code of my applications. This revived in me the interest in continuing developing my own solution that's why I started Infectorpp2.
 
 
