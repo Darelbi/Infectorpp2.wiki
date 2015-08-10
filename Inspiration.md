@@ -8,6 +8,10 @@ Note that the same author created a new framework:
 
 [Svelto](https://github.com/sebas77/Svelto) (still C# dependency injection for Unity3D), wich is my choice for developing games with Unity3D (and it makes a big difference, even on small projects).
 
+
+------
+
+
 I quickly created a C++ prototype in Summer 2013
 [Infectorpp1](https://code.google.com/p/infectorpp/) (on googlecode) and it received immediatly some attention.
 
