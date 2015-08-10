@@ -1,6 +1,7 @@
 Inspiration for Infectorpp came from a [Lightweight IoC Container for Unity3D (C#)](https://github.com/sebas77/Lightweight-IoC-Container-for-Unity3D). Most things I learned about IoC containers are from author of that container:
 
 [Article Part 1](http://www.sebaslab.com/ioc-container-for-unity3d-part-1/)
+
 [Article Part 2](http://www.sebaslab.com/ioc-container-for-unity3d-part-2/)
 
 Note that the same author created a new framework:
