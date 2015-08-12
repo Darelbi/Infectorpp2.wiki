@@ -10,4 +10,4 @@ Using a container is about having a class hiearchy wich is used in whole or in p
 
 ## Facade
 
-Having a working program, means also having dependencies. You can reduce them, but you cannot removed dependencies, however, if you are dependent on 5 classes, but you are using only 1 method on each class, it is possible that you ca
+Having a working program, means also having dependencies. You can reduce them, but you cannot remove dependencies, however, if you are dependent on 5 classes, but you are using only few methods on each class, it is possible that you can create 2/3 wrapper classes (Facade Pattern) that hides most unused functionalities and provide maybe a more convenient API for accessing the functionality.
